@@ -1,0 +1,15 @@
+NORTHERN TRUST PROJECT — OFFLINE SMOKE TEST
+Source file exists: True
+Source characters: 4198
+Chunks created with size=500, overlap=100: 11
+
+Question: What services are included in Asset Servicing?
+
+Retrieved preview 1 (keyword overlap=7):
+responds to the growing complexity of clients' needs with patented technology and customized financial solutions. Services include trust, custody, treasury, banking, and analytical and reporting solutions.  Front and Middle Office Solutions: Tailored services can help clients meet the changing demands for operational efficiency, data governance, ri
+
+Retrieved preview 2 (keyword overlap=5):
+sive family office services, including advice-driven wealth management, investment management, banking and asset administration solutions.  INSIGHTS AND RESEARCH  Northern Trust provides insights from its asset servicing, investment management and wealth management experts.  Technology and Data: Fintech insights intended to support financial decisi
+
+PASS: source loading, chunking and offline keyword retrieval completed.
+NOTE: this smoke test is not the LangChain embedding + FAISS pipeline.
